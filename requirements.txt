@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+scikit-learn
+joblib
+bcrypt
+plotly
+pdfplumber
+google-genai
+python-dotenv
